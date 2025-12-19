@@ -1,0 +1,6 @@
+framework module Pods_Cryb {
+  umbrella header "Pods-Cryb-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,6 @@
+framework module Pods_Cryb_CrybUITests {
+  umbrella header "Pods-Cryb-CrybUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

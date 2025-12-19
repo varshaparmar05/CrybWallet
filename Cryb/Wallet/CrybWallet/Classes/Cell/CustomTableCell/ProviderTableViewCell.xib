@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Karla-Bold.ttf">
+            <string>Karla-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="ProviderTableViewCell" rowHeight="80" id="c4q-qi-NiP" customClass="ProviderTableViewCell" customModule="CrybWallet" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="80"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="c4q-qi-NiP" id="2zd-fG-RjM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="80"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="hVS-3p-zjd">
+                        <rect key="frame" x="5" y="5" width="310" height="65"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="transak" translatesAutoresizingMaskIntoConstraints="NO" id="Xj4-FQ-pIu">
+                                <rect key="frame" x="19" y="17" width="31" height="31"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="31" id="fDl-bb-Fz1"/>
+                                    <constraint firstAttribute="height" constant="31" id="gOH-zs-a4v"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Transak" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="W1T-0o-jcU">
+                                <rect key="frame" x="66" y="12" width="56.5" height="18"/>
+                                <fontDescription key="fontDescription" name="Karla-Bold" family="Karla" pointSize="15"/>
+                                <color key="textColor" red="0.14901960780000001" green="0.086274509799999996" blue="0.086274509799999996" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Third Party Provider" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="G6C-c7-dAD">
+                                <rect key="frame" x="66" y="32" width="123.5" height="15.5"/>
+                                <fontDescription key="fontDescription" name="Karla-Bold" family="Karla" pointSize="13"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_rightArc" translatesAutoresizingMaskIntoConstraints="NO" id="LMH-dR-eTo">
+                                <rect key="frame" x="275" y="22.5" width="20" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="cZf-mh-VQ6"/>
+                                    <constraint firstAttribute="width" constant="20" id="cyi-Mm-USr"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <gestureRecognizers/>
+                        <constraints>
+                            <constraint firstItem="W1T-0o-jcU" firstAttribute="top" secondItem="Xj4-FQ-pIu" secondAttribute="top" constant="-5" id="274-cw-tK4"/>
+                            <constraint firstItem="W1T-0o-jcU" firstAttribute="leading" secondItem="Xj4-FQ-pIu" secondAttribute="trailing" constant="16" id="HdW-Y9-pRL"/>
+                            <constraint firstAttribute="height" constant="65" id="JGo-Ks-5n8"/>
+                            <constraint firstItem="G6C-c7-dAD" firstAttribute="top" secondItem="W1T-0o-jcU" secondAttribute="bottom" constant="2" id="Jxy-eZ-5LM"/>
+                            <constraint firstItem="G6C-c7-dAD" firstAttribute="leading" secondItem="W1T-0o-jcU" secondAttribute="leading" id="L7D-Ke-fYB"/>
+                            <constraint firstAttribute="trailing" secondItem="LMH-dR-eTo" secondAttribute="trailing" constant="15" id="Lyj-nP-vkr"/>
+                            <constraint firstItem="LMH-dR-eTo" firstAttribute="centerY" secondItem="hVS-3p-zjd" secondAttribute="centerY" id="ReG-GW-KLH"/>
+                            <constraint firstItem="Xj4-FQ-pIu" firstAttribute="centerY" secondItem="hVS-3p-zjd" secondAttribute="centerY" id="bd1-xa-IKQ"/>
+                            <constraint firstItem="Xj4-FQ-pIu" firstAttribute="leading" secondItem="hVS-3p-zjd" secondAttribute="leading" constant="19" id="oPx-hl-cJD"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="viewCornerRadius">
+                                <real key="value" value="32.5"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="hVS-3p-zjd" secondAttribute="trailing" constant="5" id="9QG-5J-2dw"/>
+                    <constraint firstAttribute="bottom" secondItem="hVS-3p-zjd" secondAttribute="bottom" constant="5" id="VLg-bn-Hqg"/>
+                    <constraint firstItem="hVS-3p-zjd" firstAttribute="top" secondItem="2zd-fG-RjM" secondAttribute="top" constant="5" id="Vq9-mE-ghf"/>
+                    <constraint firstItem="hVS-3p-zjd" firstAttribute="leading" secondItem="2zd-fG-RjM" secondAttribute="leading" constant="5" id="h3P-cg-qRf"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="9b1-18-PPj"/>
+            <connections>
+                <outlet property="coinDetailView" destination="hVS-3p-zjd" id="V5t-y1-HUU"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="97.098214285714278"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="ic_rightArc" width="20" height="20"/>
+        <image name="transak" width="26" height="26"/>
+    </resources>
+</document>

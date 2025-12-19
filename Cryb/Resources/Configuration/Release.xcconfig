@@ -1,0 +1,10 @@
+//
+//  Release.xcconfig
+//  Cryb
+//
+//  Created by Yagnik Suthar on 11/02/22.
+//
+
+BRANCH_KEY = key_live_coXNp4eHdMTjyHPVSFi88onpCDfCOh99
+APP_URL_SCHEME = cryb
+URL_IDENTIFIER = links.cryb.com

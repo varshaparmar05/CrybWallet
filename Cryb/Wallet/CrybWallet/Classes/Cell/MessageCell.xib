@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Karla-Bold.ttf">
+            <string>Karla-Bold</string>
+        </array>
+        <array key="Karla-Regular.ttf">
+            <string>Karla-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="MessageCell" rowHeight="80" id="KGk-i7-Jjw" customClass="MessageCell" customModule="Cryb" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="342" height="68"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="342" height="68"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="7gS-Kx-lnx">
+                        <rect key="frame" x="5" y="9" width="50" height="50"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="mDE-N1-pkT"/>
+                            <constraint firstAttribute="width" constant="50" id="r4r-3w-twD"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="viewCornerRadius">
+                                <real key="value" value="25"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="size" keyPath="viewShadowOffset">
+                                <size key="value" width="1" height="1"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="S0Q-ew-3if">
+                        <rect key="frame" x="5" y="9" width="50" height="50"/>
+                        <fontDescription key="fontDescription" name="Karla-Bold" family="Karla" pointSize="25"/>
+                        <color key="textColor" name="orange"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="viewCornerRadius">
+                                <real key="value" value="25"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="viewShadowColor">
+                                <color key="value" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="size" keyPath="viewShadowOffset">
+                                <size key="value" width="1" height="10"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EC2-vD-10t">
+                        <rect key="frame" x="63" y="11" width="33" height="15"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="15" id="BNM-nr-4t9"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Karla-Bold" family="Karla" pointSize="13"/>
+                        <color key="textColor" name="orange"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="deQ-Q2-mYr">
+                        <rect key="frame" x="104.5" y="11" width="29" height="15"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="15" id="JbG-bs-n2a"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Karla-Regular" family="Karla" pointSize="12"/>
+                        <color key="textColor" systemColor="systemGray2Color"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sb3-dI-uyH">
+                        <rect key="frame" x="63" y="29" width="259" height="14"/>
+                        <fontDescription key="fontDescription" name="Karla-Regular" family="Karla" pointSize="14"/>
+                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bB7-iu-QzH">
+                        <rect key="frame" x="63" y="48" width="29" height="15"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="15" id="1R0-qB-HXA"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Karla-Regular" family="Karla" pointSize="12"/>
+                        <color key="textColor" systemColor="linkColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="S0Q-ew-3if" firstAttribute="height" secondItem="7gS-Kx-lnx" secondAttribute="height" id="2zX-QP-xGp"/>
+                    <constraint firstItem="7gS-Kx-lnx" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="5" id="3Gk-1M-7O8"/>
+                    <constraint firstItem="EC2-vD-10t" firstAttribute="leading" secondItem="7gS-Kx-lnx" secondAttribute="trailing" constant="8" symbolic="YES" id="3yL-6K-7ja"/>
+                    <constraint firstItem="sb3-dI-uyH" firstAttribute="leading" secondItem="7gS-Kx-lnx" secondAttribute="trailing" constant="8" symbolic="YES" id="ANp-Xp-LKS"/>
+                    <constraint firstAttribute="trailing" secondItem="sb3-dI-uyH" secondAttribute="trailing" constant="20" symbolic="YES" id="DiP-4e-fVG"/>
+                    <constraint firstItem="deQ-Q2-mYr" firstAttribute="leading" secondItem="EC2-vD-10t" secondAttribute="trailing" constant="8.5" id="LdQ-3a-G7N"/>
+                    <constraint firstItem="deQ-Q2-mYr" firstAttribute="centerY" secondItem="EC2-vD-10t" secondAttribute="centerY" id="WFA-81-OCZ"/>
+                    <constraint firstAttribute="bottom" secondItem="sb3-dI-uyH" secondAttribute="bottom" constant="25" id="YPF-sk-ECv"/>
+                    <constraint firstItem="bB7-iu-QzH" firstAttribute="leading" secondItem="7gS-Kx-lnx" secondAttribute="trailing" constant="8" symbolic="YES" id="b4a-60-t3V"/>
+                    <constraint firstItem="sb3-dI-uyH" firstAttribute="top" secondItem="EC2-vD-10t" secondAttribute="bottom" constant="3" id="c5I-uP-1UK"/>
+                    <constraint firstItem="7gS-Kx-lnx" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="9" id="cof-zE-3AA"/>
+                    <constraint firstAttribute="bottom" secondItem="bB7-iu-QzH" secondAttribute="bottom" constant="5" id="ds4-Zv-m5D"/>
+                    <constraint firstItem="S0Q-ew-3if" firstAttribute="width" secondItem="7gS-Kx-lnx" secondAttribute="width" id="iY3-kP-t60"/>
+                    <constraint firstItem="EC2-vD-10t" firstAttribute="top" secondItem="7gS-Kx-lnx" secondAttribute="top" constant="2" id="j92-1g-EHP"/>
+                    <constraint firstItem="S0Q-ew-3if" firstAttribute="centerX" secondItem="7gS-Kx-lnx" secondAttribute="centerX" id="jF8-qX-MPO"/>
+                    <constraint firstItem="7gS-Kx-lnx" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="kjK-Od-Q3E"/>
+                    <constraint firstItem="S0Q-ew-3if" firstAttribute="centerY" secondItem="7gS-Kx-lnx" secondAttribute="centerY" id="skc-2f-4q5"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="detailname" destination="sb3-dI-uyH" id="PKR-uR-J4C"/>
+                <outlet property="imgUser" destination="7gS-Kx-lnx" id="J76-Jy-tRp"/>
+                <outlet property="lblDate" destination="deQ-Q2-mYr" id="hyg-ci-32U"/>
+                <outlet property="lblNamimg" destination="S0Q-ew-3if" id="4JR-El-Urx"/>
+                <outlet property="lblRectioncount" destination="bB7-iu-QzH" id="b4p-fF-x4Z"/>
+                <outlet property="name" destination="EC2-vD-10t" id="Rzb-vf-9id"/>
+            </connections>
+            <point key="canvasLocation" x="-36.231884057971016" y="-27.455357142857142"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="orange">
+            <color red="0.96862745098039216" green="0.57647058823529407" blue="0.10196078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="linkColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGray2Color">
+            <color red="0.68235294117647061" green="0.68235294117647061" blue="0.69803921568627447" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>$(URL_IDENTIFIER)</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>$(APP_URL_SCHEME)</string>
+			</array>
+		</dict>
+	</array>
+	<key>LSMinimumSystemVersion</key>
+	<string>12.0</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Karla-Regular.ttf</string>
+		<string>Karla-Bold.ttf</string>
+	</array>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleDefault</string>
+	<key>branch_key</key>
+	<dict>
+		<key>live</key>
+		<string>key_live_coXNp4eHdMTjyHPVSFi88onpCDfCOh99</string>
+		<key>test</key>
+		<string>key_test_ci3Hm6iVfMHivHSVRvqUIdeivtjCGrom</string>
+	</dict>
+	<key>branch_universal_link_domains</key>
+	<array>
+		<string>links.cryb.com</string>
+		<string>bp4f2-alternate.test-app.link</string>
+		<string>dev.links.cryb.com</string>
+	</array>
+</dict>
+</plist>

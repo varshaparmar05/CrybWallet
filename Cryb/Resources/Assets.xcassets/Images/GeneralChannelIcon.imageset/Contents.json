@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "GeneralChannelIcon.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

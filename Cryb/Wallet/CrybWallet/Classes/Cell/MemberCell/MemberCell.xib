@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Karla-ExtraBold.ttf">
+            <string>Karla-ExtraBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="70" id="KGk-i7-Jjw" customClass="MemberCell" customModule="Cryb" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Sm5-mA-cMw">
+                        <rect key="frame" x="60" y="1.5" width="41.5" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="21" id="cL7-l5-Tpk"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cwl-od-W1G">
+                        <rect key="frame" x="60" y="23" width="35.5" height="17"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <color key="textColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="CrybIcon" translatesAutoresizingMaskIntoConstraints="NO" id="PBC-K4-kI9">
+                        <rect key="frame" x="5" y="-3" width="50" height="50"/>
+                        <color key="backgroundColor" systemColor="tintColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="9tJ-cv-O6w"/>
+                            <constraint firstAttribute="width" constant="50" id="Dl9-l0-IUW"/>
+                        </constraints>
+                    </imageView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="B6F-ad-M70">
+                        <rect key="frame" x="260" y="2" width="60" height="40"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="60" id="hda-gU-MZT"/>
+                        </constraints>
+                        <color key="tintColor" systemColor="systemPinkColor"/>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" image="icn_delete"/>
+                        <connections>
+                            <action selector="clickMore:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="0dv-FZ-sg8"/>
+                        </connections>
+                    </button>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="KGG-4F-fq2">
+                        <rect key="frame" x="103.5" y="1.5" width="10" height="10"/>
+                        <color key="backgroundColor" systemColor="systemGreenColor"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="10" id="fDx-Wb-igf"/>
+                            <constraint firstAttribute="height" constant="10" id="kj1-mH-qnl"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="V" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="28L-K4-rH9">
+                        <rect key="frame" x="5" y="-3" width="50" height="50"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="33m-ax-umd"/>
+                            <constraint firstAttribute="width" constant="50" id="l3D-fM-ONY"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Karla-ExtraBold" family="Karla" pointSize="18"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="viewCornerRadius">
+                                <real key="value" value="25"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="cwl-od-W1G" firstAttribute="leading" secondItem="Sm5-mA-cMw" secondAttribute="leading" id="0aX-FR-SNz"/>
+                    <constraint firstItem="KGG-4F-fq2" firstAttribute="leading" secondItem="Sm5-mA-cMw" secondAttribute="trailing" constant="2" id="4cH-vF-gX2"/>
+                    <constraint firstItem="cwl-od-W1G" firstAttribute="top" secondItem="Sm5-mA-cMw" secondAttribute="bottom" constant="0.5" id="9Pg-GB-cFw"/>
+                    <constraint firstAttribute="bottom" secondItem="B6F-ad-M70" secondAttribute="bottom" constant="2" id="N9h-GX-g7J"/>
+                    <constraint firstItem="Sm5-mA-cMw" firstAttribute="leading" secondItem="PBC-K4-kI9" secondAttribute="trailing" constant="5" id="QBe-CL-PEs"/>
+                    <constraint firstAttribute="trailing" secondItem="B6F-ad-M70" secondAttribute="trailing" id="UFr-sa-e5j"/>
+                    <constraint firstItem="B6F-ad-M70" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="2" id="cV0-j9-ZX1"/>
+                    <constraint firstItem="KGG-4F-fq2" firstAttribute="top" secondItem="Sm5-mA-cMw" secondAttribute="top" id="dJ9-ku-0yR"/>
+                    <constraint firstItem="PBC-K4-kI9" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="hNG-dG-MzL"/>
+                    <constraint firstItem="Sm5-mA-cMw" firstAttribute="centerY" secondItem="PBC-K4-kI9" secondAttribute="centerY" constant="-10" id="lhP-C9-XPh"/>
+                    <constraint firstItem="28L-K4-rH9" firstAttribute="centerX" secondItem="PBC-K4-kI9" secondAttribute="centerX" id="ogx-fr-Onc"/>
+                    <constraint firstItem="28L-K4-rH9" firstAttribute="centerY" secondItem="PBC-K4-kI9" secondAttribute="centerY" id="ut8-sB-C0n"/>
+                    <constraint firstItem="PBC-K4-kI9" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="5" id="vqS-kY-2zb"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="btnMoreAction" destination="B6F-ad-M70" id="WjN-q2-CzS"/>
+                <outlet property="detailname" destination="cwl-od-W1G" id="DXG-fg-I4m"/>
+                <outlet property="imgOnline" destination="KGG-4F-fq2" id="r6l-oQ-3dD"/>
+                <outlet property="imgUser" destination="PBC-K4-kI9" id="BEU-Pa-ZVp"/>
+                <outlet property="lblNamimg" destination="28L-K4-rH9" id="gYf-Xq-42f"/>
+                <outlet property="name" destination="Sm5-mA-cMw" id="NsT-HB-bbd"/>
+            </connections>
+            <point key="canvasLocation" x="-17.39130434782609" y="97.098214285714278"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="CrybIcon" width="172" height="178"/>
+        <image name="icn_delete" width="24" height="24"/>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156862745098" green="0.7803921568627451" blue="0.34901960784313724" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.17647058823529413" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="tintColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

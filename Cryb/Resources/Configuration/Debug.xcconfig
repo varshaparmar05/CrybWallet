@@ -1,0 +1,10 @@
+//
+//  Debug.xcconfig
+//  Cryb
+//
+//  Created by Yagnik Suthar on 11/02/22.
+//
+
+BRANCH_KEY = key_test_ci3Hm6iVfMHivHSVRvqUIdeivtjCGrom
+APP_URL_SCHEME = cryb-test
+URL_IDENTIFIER = dev.cryb.buildwith.studio
